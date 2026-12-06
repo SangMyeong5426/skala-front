@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>커밋으로 본 작업 기간</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #0D1117; color: #E6E6EA; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1040px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+      text-transform: uppercase; color: #A1A1AA; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: #E6E6EA; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">개발 타임라인 · skala-front</p>
+    <h1>커밋으로 본 작업 기간</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 416" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="timeline-dark-title timeline-dark-desc">
+        <title id="timeline-dark-title">커밋으로 본 작업 기간</title>
+        <desc id="timeline-dark-desc">2026년 7월 15일부터 18일까지 허브 페이지, 1일차·2일차 실습, CSS, JavaScript, 미디어를 커밋하고 11월 17일에 저장소 설정과 README를 더한 커밋 13건의 gantt.</desc>
+        <defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#A1A1AA"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#CFA3D3"/></marker><marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#7EA6F5"/></marker></defs>
+        <rect width="100%" height="100%" fill="#0D1117"/>
+        <line x1="200" y1="64" x2="200" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="280" y="56" fill="#A1A1AA" font-size="11" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">7/15</text>
+        <line x1="360" y1="64" x2="360" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="440" y="56" fill="#A1A1AA" font-size="11" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">7/16</text>
+        <line x1="520" y1="64" x2="520" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="600" y="56" fill="#A1A1AA" font-size="11" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">7/17</text>
+        <line x1="680" y1="64" x2="680" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="760" y="56" fill="#A1A1AA" font-size="11" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">7/18</text>
+        <line x1="868" y1="64" x2="868" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="904" y="56" fill="#A1A1AA" font-size="11" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">11/17</text>
+        <line x1="840" y1="64" x2="840" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8" stroke-dasharray="3,3"/>
+        <text x="852" y="56" fill="#A1A1AA" font-size="11" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">⋯</text>
+        <line x1="20" y1="72" x2="940" y2="72" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="92" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">html/ 바로 아래</text>
+        <text x="28" y="105" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">허브 · 초기 실습</text>
+        <rect x="264.5" y="80" width="402.0" height="24" rx="4" fill="rgba(207,163,211,0.10)" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="268.5" y1="84" x2="268.5" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="271.3" y1="84" x2="271.3" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="280.5" y1="84" x2="280.5" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="286.7" y1="84" x2="286.7" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="300.7" y1="84" x2="300.7" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="342.3" y1="84" x2="342.3" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="363.5" y1="84" x2="363.5" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="499.3" y1="84" x2="499.3" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="662.5" y1="84" x2="662.5" y2="100" stroke="#CFA3D3" stroke-width="1"/>
+        <line x1="20" y1="112" x2="940" y2="112" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="132" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">1일차 실습</text>
+        <text x="28" y="145" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">HTML_CSS_JS_DAY_1/</text>
+        <rect x="658.5" y="120" width="155.8" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="662.5" y1="124" x2="662.5" y2="140" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="810.3" y1="124" x2="810.3" y2="140" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="20" y1="152" x2="940" y2="152" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="172" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">2일차 실습</text>
+        <text x="28" y="185" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">HTML_CSS_JS_DAY_2/</text>
+        <rect x="658.5" y="160" width="155.8" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="662.5" y1="164" x2="662.5" y2="180" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="810.3" y1="164" x2="810.3" y2="180" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="20" y1="192" x2="940" y2="192" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="212" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">CSS</text>
+        <text x="28" y="225" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">CSS/</text>
+        <rect x="338.5" y="200" width="475.8" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="342.5" y1="204" x2="342.5" y2="220" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="363.5" y1="204" x2="363.5" y2="220" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="499.3" y1="204" x2="499.3" y2="220" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="662.5" y1="204" x2="662.5" y2="220" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="810.3" y1="204" x2="810.3" y2="220" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="20" y1="232" x2="940" y2="232" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="252" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">JavaScript</text>
+        <text x="28" y="265" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">js/</text>
+        <rect x="495.3" y="240" width="319.0" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="499.3" y1="244" x2="499.3" y2="260" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="662.5" y1="244" x2="662.5" y2="260" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="810.3" y1="244" x2="810.3" y2="260" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="20" y1="272" x2="940" y2="272" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="292" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">미디어</text>
+        <text x="28" y="305" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">media/</text>
+        <rect x="338.5" y="280" width="328.0" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="342.5" y1="284" x2="342.5" y2="300" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="499.3" y1="284" x2="499.3" y2="300" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="662.5" y1="284" x2="662.5" y2="300" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="20" y1="312" x2="940" y2="312" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <text x="28" y="332" fill="#E6E6EA" font-size="11" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">저장소 설정 · 문서</text>
+        <text x="28" y="345" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">.gitignore · README</text>
+        <rect x="338.5" y="320" width="475.8" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="342.5" y1="324" x2="342.5" y2="340" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="499.3" y1="324" x2="499.3" y2="340" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="662.5" y1="324" x2="662.5" y2="340" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="810.3" y1="324" x2="810.3" y2="340" stroke="#E6E6EA" stroke-width="1"/>
+        <rect x="884.1" y="320" width="36.0" height="24" rx="4" fill="rgba(161,161,170,0.15)" stroke="#A1A1AA" stroke-width="1"/>
+        <line x1="888.1" y1="324" x2="888.1" y2="340" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="916.1" y1="324" x2="916.1" y2="340" stroke="#E6E6EA" stroke-width="1"/>
+        <line x1="20" y1="352" x2="940" y2="352" stroke="rgba(230,230,234,0.1)" stroke-width="0.8"/>
+        <rect x="28" y="376" width="28" height="16" rx="4" fill="rgba(207,163,211,0.10)" stroke="#CFA3D3" stroke-width="1"/>
+        <text x="64" y="389" fill="#A1A1AA" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">커밋이 가장 많은 레인</text>
+        <line x1="232" y1="376" x2="232" y2="392" stroke="#E6E6EA" stroke-width="1"/>
+        <text x="244" y="389" fill="#A1A1AA" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">커밋 한 건</text>
+        <line x1="340" y1="376" x2="340" y2="392" stroke="rgba(230,230,234,0.1)" stroke-width="1.2" stroke-dasharray="3,3"/>
+        <text x="352" y="389" fill="#A1A1AA" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">7/18과 11/17 사이를 줄임</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

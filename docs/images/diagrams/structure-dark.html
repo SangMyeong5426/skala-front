@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>실습 페이지와 공용 폴더</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #0D1117; color: #E6E6EA; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1040px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+      text-transform: uppercase; color: #A1A1AA; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: #E6E6EA; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">실습 구성 · skala-front</p>
+    <h1>실습 페이지와 공용 폴더</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="structure-dark-title structure-dark-desc">
+        <title id="structure-dark-title">실습 페이지와 공용 폴더</title>
+        <desc id="structure-dark-desc">허브 페이지와 1일차·2일차 실습 페이지가 공용 폴더 CSS, js, media를 상대 경로로 불러오는 구성. 2일차 할 일 관리 앱은 ES 모듈, localStorage, fetch를 쓴다.</desc>
+        <defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#A1A1AA"/></marker><marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#CFA3D3"/></marker><marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#7EA6F5"/></marker></defs>
+        <rect width="100%" height="100%" fill="#0D1117"/>
+        <path d="M 180,332 V 384" fill="none" stroke="#A1A1AA" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M 480,332 V 384" fill="none" stroke="#A1A1AA" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M 780,332 V 384" fill="none" stroke="#A1A1AA" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <rect x="190" y="350" width="88" height="16" rx="2" fill="#0D1117"/>
+        <text x="234" y="362" fill="#A7A7B0" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">CSS · media</text>
+        <rect x="490" y="350" width="88" height="16" rx="2" fill="#0D1117"/>
+        <text x="534" y="362" fill="#A7A7B0" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">CSS · media</text>
+        <rect x="790" y="350" width="112" height="16" rx="2" fill="#0D1117"/>
+        <text x="846" y="362" fill="#A7A7B0" font-size="12" font-weight="500" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">CSS · js · media</text>
+        <rect x="40" y="40" width="280" height="292" rx="6" fill="#0D1117"/>
+        <rect x="40" y="40" width="280" height="292" rx="6" fill="#161B22" stroke="#E6E6EA" stroke-width="1"/>
+        <text x="60" y="68" fill="#E6E6EA" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">허브 페이지</text>
+        <text x="60" y="86" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">html/index.html</text>
+        <rect x="340" y="40" width="280" height="292" rx="6" fill="#0D1117"/>
+        <rect x="340" y="40" width="280" height="292" rx="6" fill="#161B22" stroke="#E6E6EA" stroke-width="1"/>
+        <text x="360" y="68" fill="#E6E6EA" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">1일차 실습</text>
+        <text x="360" y="86" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">HTML_CSS_JS_DAY_1/</text>
+        <rect x="640" y="40" width="280" height="292" rx="6" fill="#0D1117"/>
+        <rect x="640" y="40" width="280" height="292" rx="6" fill="#161B22" stroke="#E6E6EA" stroke-width="1"/>
+        <text x="660" y="68" fill="#E6E6EA" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">2일차 실습</text>
+        <text x="660" y="86" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">HTML_CSS_JS_DAY_2/</text>
+        <text x="60" y="120" fill="#A1A1AA" font-size="10" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">허브에서 잇는 페이지</text>
+        <text x="60" y="144" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">자기소개하기</text>
+        <text x="60" y="166" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">나의 강의 시간표</text>
+        <text x="60" y="188" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">나의 휴일 일정표</text>
+        <text x="60" y="210" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">나의 여행지</text>
+        <text x="60" y="232" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">회원가입 → 회원가입 결과</text>
+        <text x="360" y="120" fill="#A1A1AA" font-size="10" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">Practice · 5개</text>
+        <text x="360" y="144" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">웹 작업 흐름(before · after)</text>
+        <text x="360" y="166" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">나의 소개 페이지 · 새 탭 바로가기</text>
+        <text x="360" y="188" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">회원가입 · 나의 여행지</text>
+        <text x="360" y="230" fill="#A1A1AA" font-size="10" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">종합실습 · 2개</text>
+        <text x="360" y="254" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">회원가입 폼과 결과 표</text>
+        <text x="360" y="276" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">제주도 여행지 소개 원페이지</text>
+        <text x="660" y="120" fill="#A1A1AA" font-size="10" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">Practice · 5개</text>
+        <text x="660" y="144" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">CSS 스타일링 · JavaScript 기초</text>
+        <text x="660" y="166" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">DOM · Event · Async · Module</text>
+        <text x="660" y="188" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">Wrap-up Quiz</text>
+        <text x="660" y="230" fill="#A1A1AA" font-size="10" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">종합실습 · 2개</text>
+        <text x="660" y="254" fill="#E6E6EA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">반응형 상품 카드 갤러리</text>
+        <rect x="656" y="268" width="248" height="48" rx="6" fill="#0D1117"/>
+        <rect x="656" y="268" width="248" height="48" rx="6" fill="rgba(207,163,211,0.10)" stroke="#CFA3D3" stroke-width="1"/>
+        <text x="780" y="287" fill="#E6E6EA" font-size="12" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">할 일 관리 앱</text>
+        <text x="780" y="305" fill="#A1A1AA" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">ES module · localStorage · fetch</text>
+        <rect x="40" y="384" width="880" height="72" rx="6" fill="#0D1117"/>
+        <rect x="40" y="384" width="880" height="72" rx="6" fill="rgba(230,230,234,0.03)" stroke="rgba(230,230,234,0.3)" stroke-width="1"/>
+        <text x="60" y="412" fill="#E6E6EA" font-size="13" font-weight="600" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">공용 폴더</text>
+        <text x="60" y="432" fill="#A1A1AA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="start">상대 경로로 불러온다</text>
+        <text x="340" y="414" fill="#E6E6EA" font-size="12" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">CSS/</text>
+        <text x="340" y="434" fill="#A1A1AA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">스타일시트 5개</text>
+        <text x="560" y="414" fill="#E6E6EA" font-size="12" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">js/</text>
+        <text x="560" y="434" fill="#A1A1AA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">모듈 예제 · 할 일 앱 모듈</text>
+        <text x="780" y="414" fill="#E6E6EA" font-size="12" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">media/</text>
+        <text x="780" y="434" fill="#A1A1AA" font-size="12" font-family="'Geist', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">사진 · 영상 · 음악</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
