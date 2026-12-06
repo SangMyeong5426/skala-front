@@ -50,7 +50,7 @@ SKALA 과정에서 HTML, CSS, JavaScript를 실습한 결과물을 모은 저장
 | 2일차 `01_product_gallery` | 게임 판매 플랫폼 콘셉트의 상품 카드 6개. 다크모드, 장바구니, 담기 애니메이션, 구매 모달 | CSS 변수, CSS Grid 3열→2열(900px)→1열(600px), `<dialog>`의 `showModal()` |
 | 2일차 `02_todo_app` | 월간 캘린더와 이은 할 일 관리. 추가·완료·삭제, 필터, 인라인 수정, 완료율별 문구 | ES 모듈(`app.js`, `storage.js`), `localStorage`, `fetch`로 `feedback.json` 읽기, 실패 시 기본 문구 |
 
-할 일 관리 앱의 완료율 문구는 `js/todo/feedback.json`에 0%, 1~49%, 50~99%, 100% 네 구간으로 나뉘어 있다.
+할 일 관리 앱의 완료율 문구는 `js/todo/feedback.json`에 0%, 1\~49%, 50\~99%, 100% 네 구간으로 나뉘어 있다.
 
 ## 화면
 
